@@ -1,0 +1,4 @@
+jupyterlab
+pandas
+beautifulsoup4
+selenium>=4.6
